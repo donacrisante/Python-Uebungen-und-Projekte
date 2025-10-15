@@ -1,0 +1,2415 @@
+
+Übung 2.3.Ü.01:
+
+a)
+int = 40
+float = 2.15
+str = "Hallo Dona"
+complex = 2 + 0.3j
+
+b)
+print("Der Datentyp von int ist:", type(int))
+print("Der Datentyp von float ist:", type(float))
+print("Der Datentyp von str ist:", type(str))
+print("Der Datentyp von complex ist:", type(complex))
+
+c)
+summe = int + float
+print("Die Summe von int und float ist:", summe)
+print("Der Datentyp von summe ist:", type(summe))
+
+d)
+neuer_str = str + " - Python Basics"
+print("Die neue Zeichenkette ist:", neuer_str)
+
+
+Übung 2.4.Ü.01:
+
+a) Liste
+meine_besten_freunde = ["Ceci", "Verena", "Véro", "Gaetan", "Olivia"]
+
+b)
+meine_besten_freunde.append("Jule")
+meine_besten_freunde.append("Elodie")
+
+c)
+meine_besten_freunde.remove("Verena")
+
+d) Tupel
+ganzzahlen_tupel = (24, 10, 450)
+
+e) Tupel in Liste konvertieren
+ganzzahlen_liste = list(ganzzahlen_tupel)
+ganzzahlen_liste.append(60)
+
+#Ausgabe der Liste
+print(ganzzahlen_liste)
+
+f) Menge
+lieblingsfrüchte = {"Kiwi", "Nektarine", "Erdbeere"}
+
+g)
+lieblingsfrüchte.add("Banane")
+print(lieblingsfrüchte)
+
+h)
+dict = {"Schweiz": "Bern", "Italien":"Rom", "Deutschland":"Berlin"}
+
+
+Übung 2.5.Ü.01:
+
+a)
+ganzzahl = 4
+dezimalzahl = 4.2
+komplexe_zahl = 20j
+zeichenkette = "Hallo, Dona!"
+tupel = ("Dona", 1986, "Genf")
+liste = ["Apfel", "Erdbeere", "Banane"]
+menge = {"Apfel", "Erdbeere", "Banane"}
+
+b) Ausgabe der Datentypen
+print(type(ganzzahl))  # <class 'int'>
+print(type(dezimalzahl))  # <class 'float'>
+print(type(komplexe_zahl))  # <class 'complex'>
+print(type(zeichenkette))  # <class 'str'>
+print(type(tupel))  # <class 'tuple'>
+print(type(liste))  # <class 'list'>
+print(type(menge))  # <class 'set'>
+
+c) Konvertieren von int zu float und str
+ganzzahl_float = float(ganzzahl)
+ganzzahl_str = str(ganzzahl)
+print(ganzzahl_float)
+print(ganzzahl_str)
+
+d) Erstellung einer neuen Liste
+neue_liste = liste[:2]
+if tupel[-1] not in neue_liste:
+    neue_liste.append(tupel[-1])
+print(neue_liste)
+
+e) Hinzufügen von Elementen zur Menge
+menge.add("Apfel")
+menge.add("Birne")
+print(menge)
+
+
+Übung 2.5.Ü.02:
+
+a)
+ganzzahl = 42
+dezimalzahl = 4.2
+komplexe_zahl = 20j
+zeichenkette = "Hallo, Dona!"
+tupel = ("Dona", 1986, "Genf")
+liste = ["Apfel", "Erdbeere", "Banane"]
+menge = {"Apfel", "Erdbeere", "Banane"}
+
+b) Überprüfung der Datentypen
+print("Datentyp von ganzzahl ist:", type(ganzzahl))
+print("Datentyp von dezimalzahl ist:", type(dezimalzahl))
+print("Datentyp von komplexe_zahl ist:", type(komplexe_zahl))
+print("Datentyp von zeichenkette ist:", type(zeichenkette))
+print("Datentyp von tupel ist:", type(tupel))
+print("Datentyp von liste ist:", type(liste))
+print("Datentyp von menge ist:", type(menge))
+
+Andere Syntax:
+print(f"Der Datentyp von ganzzahl ist: {type(ganzzahl)}")
+print(f"Der Datentyp von dezimalzahl ist: {type(dezimalzahl)}")
+print(f"Der Datentyp von komplexe_zahl ist: {type(komplexe_zahl)}")
+print(f"Der Datentyp von zeichenkette ist: {type(zeichenkette)}")
+print(f"Der Datentyp von tupel ist: {type(tupel)}")
+print(f"Der Datentyp von liste ist: {type(liste)}")
+print(f"Der Datentyp von menge ist: {type(menge)}")
+
+c) Konvertieren von float zu int
+dezimalzahl_int = int(dezimalzahl)
+
+d)
+neue_liste = [liste[0], liste[1], tupel[-1]]
+print(neue_liste)
+
+Andere Syntax:
+neue_liste = [liste[:2] + [tuple[-1]]
+print(neue_liste)
+
+e) Hinzufügen von neuem Element zur Menge
+menge.add("Birne")
+print(menge)
+
+
+Übung 3.3.Ü.01:
+
+a)
+int, 42
+float, 3.14
+str, "Hallo Dona!"
+bool, True/False
+
+b)
+meine_liste = [42, 3.14, "Hallo Dona!"]
+for element in meine_liste:
+    print(type(element))
+
+c)
+ganzzahl = 42
+gleitkommazahl = float(ganzzahl)
+print(gleitkommazahl)
+
+e)
+#Eingabe
+str1 = "Dona ist "
+int = 39
+
+#Verarbeitung
+str2 = str(int)
+result = str1 + str2
+
+#Ausgabe
+print(result)
+
+
+Übung 3.6.Ü.01
+
+a)
+meine_ganzzahlen = [1, 2, 3, 4, 5]
+
+summe = sum(meine_ganzzahlen)
+print("Meine Summe ist:", summe)
+
+durchschnitt = summe/len(ganzzahlen)
+print("Durchschnitt ist:", durchschnitt)
+
+b)
+# Einlesen einer Zeichenkette vom Benutzer
+
+eingabe = input("Bitte gib eine Zahl ein: ")
+
+# Überprüfung, ob die Eingabe eine Ganzzahl oder eine Gleitkommazahl ist
+
+try:
+    # Versuche, die Eingabe in eine Ganzzahl umzuwandeln
+    int(eingabe)
+    print("Die Eingabe ist eine Ganzzahl.")
+except ValueError:
+
+try:
+    # Versuche, die Eingabe in eine Gleitkommazahl umzuwandeln
+    float(eingabe)
+    print("Die Eingabe ist eine Gleitkommazahl.")
+except ValueError:
+    print("Die Eingabe ist weder eine Ganzzahl noch eine Gleitkommazahl.")
+
+c)
+#Eingabe: Fordere den Benutzer auf, zwei Zahlen einzugeben
+zahl1 = float(input("Bitte gib die erste Zahl ein: "))
+zahl2 = float(input("Bitte gib die zweite Zahl ein: "))
+
+#Verarbeitung
+produkt = zahl1 * zahl2
+
+#Ausgabe
+print("Das Ergebnis der Multiplikation ist:", produkt)
+
+d)
+print("Willkommen zum Fehlerfindungs-Quiz!")
+zahl1 = int(input("Bitte gib eine Zahl ein: "))
+zahl2 = int(input("Bitte gib eine andere Zahl ein: "))
+ergebnis = zahl1 + zahl2
+print("Das Ergebnis der Addition ist: ", ergebnis)
+
+
+Transferaufgabe 4.1.A.01
+
+a)
+liste = [('A', 1), ('B', 2), ('C', 3), ('D', 4), ('E', 5)]
+
+b)
+def pruefe_liste(buchstabe, zahl):
+    if (buchstabe, zahle) in liste:
+        print(f"Element gefunden: ({Buchstabe}, {Zahl})")
+    else:
+        print("Element nicht gefunden.")
+
+c)
+def string_to_int(zeichenkette):
+    zahl = int(zeichenkette)
+    print(f"Umwandlung erfolgreich: {zahl}")
+    return zahl
+
+d)
+Diese Funktion versucht, eine gegebene Zeichenkette (String) in eine ganze Zahl (Integer) umzuwandeln.
+    
+Parameter:
+zeichenkette (str): Die Eingabezeichenkette, die in eine ganze Zahl umgewandelt werden soll.
+    
+Rückgabewert:
+int: Die umgewandelte ganze Zahl, falls die Umwandlung erfolgreich war.
+
+e)Benutzerschnittstelle
+while True:
+    aktion = input("Wähle eine Aktion: 'suchen', 'umwandeln' oder 'beenden': ")
+    if aktion == 'suchen':
+        buchstabe = input("Gib den Buchstaben des Elements ein: ")
+        zahl = int(input("Gib die Zahl des Elements ein: "))
+        pruefe_element(buchstabe, zahl)
+    elif aktion == 'umwandeln':
+        zeichenkette = input("Gib eine Zeichenkette ein, die in eine Zahl umgewandelt werden soll: ")
+        umgewandelte_zahl = zeichenkette_in_zahl(zeichenkette)
+
+        # f) Kontrollstruktur für umgewandelte Zahl
+        if umgewandelte_zahl is not None:
+            if umgewandelte_zahl > 0:
+                print("Die Zahl ist positiv.")
+            elif umgewandelte_zahl < 0:
+                print("Die Zahl ist negativ.")
+            else:
+                print("Die Zahl ist Null.")
+    elif aktion == 'beenden':
+        break
+    else:
+        print("Ungültige Eingabe. Bitte versuche es erneut.")
+
+Übung 4.4.Ü.01
+
+#Kontrollstrukturen
+
+# Initialisiere die Zählvariable für die richtigen Antworten
+
+richtige_antworten = 0
+
+# Frage 1
+
+print("Frage 1: Was ist die Hauptstadt von Frankreich?")
+print("a) Marseille\nb) Paris\nc) Lyon")
+antwort = input("Deine Antwort (a, b, c): ")
+while antwort not in ['a', 'b', 'c']:
+    print("Ungültige Eingabe. Bitte wähle a, b, oder c.")
+    antwort = input("Deine Antwort (a, b, c): ")
+if antwort == 'b':
+    richtige_antworten += 1
+
+# Frage 2
+
+print("Frage 2: Welcher Datentyp ist nicht veränderbar?")
+print("a) Liste\nb) Tupel\nc) Wörterbuch")
+antwort = input("Deine Antwort (a, b, c): ")
+while antwort not in ['a', 'b', 'c']:
+    print("Ungültige Eingabe. Bitte wähle a, b, oder c.")
+    antwort = input("Deine Antwort (a, b, c): ")
+if antwort == 'b':
+    richtige_antworten += 1
+
+# Frage 3
+
+print("Frage 3: Welches Schlüsselwort wird in Python für eine unendliche Schleife verwendet?")
+print("a) for\nb) while\nc) repeat")
+antwort = input("Deine Antwort (a, b, c): ")
+while antwort not in ['a', 'b', 'c']:
+    print("Ungültige Eingabe. Bitte wähle a, b, oder c.")
+    antwort = input("Deine Antwort (a, b, c): ")
+if antwort == 'b':
+    richtige_antworten += 1
+
+# Gib die Anzahl der richtigen Antworten aus
+
+print(f"Du hast {richtige_antworten} von 3 Fragen richtig beantwortet.")
+
+# Rückmeldung basierend auf der Anzahl der richtigen Antworten
+
+if richtige_antworten == 3:
+    print("Ausgezeichnet! Du hast alle Fragen richtig beantwortet.")
+elif richtige_antworten == 2:
+    print("Gut gemacht! Du hast zwei Fragen richtig beantwortet.")
+elif richtige_antworten == 1:
+    print("Nicht schlecht! Du hast eine Frage richtig beantwortet.")
+else:
+    print("Schade! Vielleicht klappt es beim nächsten Mal besser.")
+
+
+Übung 4.4.Ü.02
+
+#Kontrollstrukturen
+
+Musterlösung 1)
+
+# Initialisiere eine Variable, um die Schleife zu steuern
+
+fortfahren = 'Nein'
+
+while fortfahren.lower() != 'ja':
+    # Schritt a: Eingabe der aktuellen Stimmung
+    stimmung = input("Wie ist deine aktuelle Stimmung? (glücklich, traurig, müde): ")
+
+    # Schritt b: Überprüfung der Eingabe und Ausgabe einer entsprechenden Nachricht
+
+    if stimmung == 'glücklich':
+        print("Es ist toll zu hören, dass du glücklich bist!")
+    elif stimmung == 'traurig':
+        print("Es tut mir leid zu hören, dass du traurig bist. Ich hoffe, es geht dir bald besser!")
+    elif stimmung == 'müde':
+        print("Vielleicht solltest du dich etwas ausruhen. Ruhe ist wichtig.")
+    else:
+        print("Interessant! Ich weiß nicht viel über diese Stimmung.")
+
+    # Schritt d: Abfrage, ob das Programm beendet werden soll
+
+    fortfahren = input("Möchtest du das Programm beenden? (Ja/Nein): ")
+
+
+
+Musterlösung 2) (chatGPT)
+
+def stimmungs_programm():
+    while True:
+        # a) Frage den Benutzer nach seiner aktuellen Stimmung und speichere die Eingabe in einer Variablen
+        stimmung = input("Wie fühlst du dich heute? (z.B. 'glücklich', 'traurig', 'müde'): ").lower()
+
+        # b) Überprüfe die Eingabe des Benutzers und gebe eine passende Antwort aus
+        if stimmung == "glücklich":
+            # Wenn der Benutzer 'glücklich' eingibt, gib eine positive Nachricht aus
+            print("Es ist toll zu hören, dass du glücklich bist!")
+        elif stimmung == "traurig":
+            # Wenn der Benutzer 'traurig' eingibt, gib eine mitfühlende Nachricht aus
+            print("Es tut mir leid zu hören, dass du traurig bist. Ich hoffe, es geht dir bald besser!")
+        elif stimmung == "müde":
+            # Wenn der Benutzer 'müde' eingibt, gib einen Tipp zur Ruhe aus
+            print("Vielleicht solltest du dich etwas ausruhen. Ruhe ist wichtig.")
+        else:
+            # Für alle anderen Eingaben gibt das Programm eine neutrale Nachricht aus
+            print("Interessant! Ich weiß nicht viel über diese Stimmung.")
+        
+        # c) Kommentar über die Kontrollstrukturen:
+        # Die if-elif-else Struktur überprüft die Eingabe des Benutzers und gibt die passende Nachricht aus.
+        # Wenn keine der bekannten Stimmungen eingegeben wird, wird die Nachricht im else-Block ausgegeben.
+
+        # d) Frage den Benutzer, ob er das Programm beenden möchte
+        beenden = input("Möchtest du das Programm beenden? (Ja/Nein): ").lower()
+
+        # Wenn der Benutzer 'Ja' eingibt, wird die Schleife beendet und das Programm stoppt.
+        if beenden == "ja":
+            print("Danke für deine Teilnahme! Auf Wiedersehen!")
+            break
+        elif beenden == "nein":
+            # Wenn der Benutzer 'Nein' eingibt, wird das Programm wieder von vorne beginnen
+            continue
+        else:
+            # Falls der Benutzer eine ungültige Eingabe macht, wird eine Nachricht angezeigt.
+            print("Ungültige Eingabe. Bitte gib 'Ja' oder 'Nein' ein.")
+
+# Aufruf der Funktion
+stimmungs_programm()
+
+
+Übung 4.5.Ü.01
+
+# Schritt 1: Benutzer nach einer Zahl fragen und Eingabe in eine ganze Zahl umwandeln
+
+zahl = int(input("Bitte geben Sie eine ganze Zahl ein: "))
+
+# Schritt 2: Überprüfen, ob die Zahl kleiner, gleich oder größer als 10 ist
+
+if zahl < 10:
+    print("Die Zahl ist kleiner als 10.")
+elif zahl == 10:
+    print("Die Zahl ist genau 10.")
+else:
+    print("Die Zahl ist größer als 10.")
+
+# Schritt 3: Ausgabe der Zahlen von 1 bis zur eingegebenen Zahl
+
+for i in range(1, zahl + 1):
+    print(i)
+
+
+Übung 5.5.Ü.01
+
+a)
+def temperatur_umrechner(temperatur, einheit='C'):
+    if einheit.upper() == 'C':
+       umgerechnete_temp = temperatur * 9/5 + 32
+       print(f"{temperatur} °C sind {umgerechnete_temp:.2f} °F.")
+    elif einheit.upper() == 'F':
+       umgerechnete_temp = (temperatur - 32) * 5/9
+       print(f"{temperatur} °F sind {umgerechnete_temp:.2f} °C.")
+    else:
+       print("Ungültige Einheit. Bitte 'C' für Celsius oder 'F' für Fahrenheit eingeben.")
+    except ValueError:
+        print("Fehler: Bitte eine gültige Zahl für die Temperatur eingeben.")
+
+#Variante:
+
+def temperatur_umrechner(temperatur, einheit='C'):
+    if einheit == 'C':
+        return temperatur * 9/5 + 32
+    elif einheit == 'F':
+        return (temperatur - 32) * 5/9
+    else:
+        return None
+
+b)
+while True:
+    temp_input = input("Gib die Temperatur mit Einheit ein (z.B. '35 C' oder '95 F'), oder 'ende' zum Beenden: ")
+    if temp_input.lower() == 'ende':
+       print("Programm beendet.")
+        break
+        
+        einheit_input = input("Gib die Einheit ein (C für Celsius, F für Fahrenheit) oder drücke Enter für Celsius: ")
+        
+        if einheit_input == '':
+            temperatur_umrechner(temp_input)  
+        # Standardmäßig 'C' als Einheit
+        else:
+            temperatur_umrechner(temp_input, einheit_input)
+
+# Hauptprogramm starten
+main()
+
+#Variante:
+
+while True:
+    eingabe = input("Gib eine Temperatur mit Einheit ein (z.B. '35 C' oder '95 F'), oder 'ende' zum Beenden: ")
+    if eingabe.lower() == 'ende':
+        break
+    try:
+        teile = eingabe.split()
+        temp = float(teile[0])
+        if len(teile) == 2:
+            einheit = teile[1].upper()
+        else:
+            einheit = 'C'  # Standardwert, wenn keine Einheit angegeben ist
+        umgerechnet = temperatur_umrechner(temp, einheit)
+        if umgerechnet is not None:
+            if einheit == 'C':
+                print(f"{temp} °C entspricht {umgerechnet} °F")
+            else:
+                print(f"{temp} °F entspricht {umgerechnet} °C")
+        else:
+            print("Bitte gib eine gültige Einheit ('C' oder 'F') ein.")
+    except ValueError:
+        print("Bitte gib eine gültige Zahl für die Temperatur ein.")
+    except Exception as e:
+        print(f"Ein unerwarteter Fehler ist aufgetreten: {e}")
+
+
+
+Übung 5.5.Ü.02
+
+def umrechner(betrag, waehrung='USD'):
+    if waehrung == 'USD':
+        return betrag * 1.1
+    elif waehrung == 'GBP':
+        return betrag * 0.9
+    else:
+        return None
+
+while True:
+    print("Währungsumrechner: EUR zu USD oder GBP")
+    betrag = float(input("Bitte geben Sie den Betrag in EUR ein, den Sie umrechnen möchten: "))
+    waehrung = input("Bitte geben Sie die Währung ein, in die Sie umrechnen möchten (USD/GBP). Drücken Sie Enter für USD: ").upper()
+
+    if waehrung not in ["USD", "GBP", ""]:
+        print("Die angegebene Währung wird nicht unterstützt.")
+    else:
+        ergebnis = umrechner(betrag, waehrung)
+        if ergebnis is not None:
+            print(f"Umrechnungsergebnis: {ergebnis:.2f} {waehrung}")
+        else:
+            print("Es gab ein Problem mit der Währungsumrechnung.")
+    
+    weiter = input("Möchten Sie eine weitere Umrechnung durchführen? (ja/nein): ").lower()
+    if weiter != "ja":
+        print("Programm beendet.")
+        break
+
+Transferaufgabe 5.9.A.01
+
+a)
+def buch_daten_speichern(titel, autor, jahr, seiten=0):
+    buch_dict = {"titel":titel, "autor":autor, "jahr":jahr, "seiten":seiten}
+    return buch_dict
+
+b)
+def buecher_sammlung(buecher_liste):
+    gesamt_seiten = sum(buch["seiten"] for buch in buecher_liste)
+    return gesamt_seiten
+
+c)
+buecher_liste = []
+for _ in range(3):
+    titel = input("Gib den Titel des Buches ein: ")
+    autor = input("Gib den Autor des Buches ein: ")
+    jahr = int(input("Gib das Veröffentlichungsjahr des Buches ein: "))
+    seiten = input("Gib die Anzahl der Seiten des Buches ein (optional): ")
+    seiten = int(seiten) if seiten else 0
+    buch_dict = buch_daten_speichern(titel, autor, jahr, seiten)
+    buecher_liste.append(buch_dict)
+
+d)
+gesamt_seiten = buecher_sammlung(buecher_liste)
+
+e)
+print(f"Die Gesamtanzahl der Seiten aller Bücher beträgt: {gesamt_seiten}")
+    
+
+Variante ChatGPT:
+
+# a) Funktion buch_daten_speichern
+def buch_daten_speichern(titel, autor, jahr, seiten=0):
+    buch = {
+        'titel': titel,
+        'autor': autor,
+        'jahr': jahr,
+        'seiten': seiten
+    }
+    return buch
+
+# b) Funktion buecher_sammlung
+def buecher_sammlung(buecher_liste):
+    gesamt_seiten = 0
+    for buch in buecher_liste:
+        gesamt_seiten += buch['seiten']
+    return gesamt_seiten
+
+# c) Schleife zur Eingabe von drei Büchern
+buecher_liste = []
+for i in range(3):
+    print(f"Bitte geben Sie die Daten für Buch {i+1} ein:")
+    titel = input("Titel: ")
+    autor = input("Autor: ")
+    jahr = int(input("Jahr der Veröffentlichung: "))
+    seiten = input("Anzahl der Seiten (optional, drücken Sie Enter für 0): ")
+    seiten = int(seiten) if seiten else 0  # Wenn keine Seitenzahl eingegeben wird, ist sie 0
+    buch_dict = buch_daten_speichern(titel, autor, jahr, seiten)
+    buecher_liste.append(buch_dict)
+
+# d) Berechne die Gesamtzahl der Seiten
+gesamt_seiten = buecher_sammlung(buecher_liste)
+
+# e) Ausgabe der Gesamtanzahl der Seiten
+print(f"Die Gesamtzahl der Seiten aller Bücher beträgt: {gesamt_seiten}")
+
+
+Übung 5.9.Ü.01
+
+a), b)
+def berechne_durchschnitt(zahlen):
+    if not zahlen:  
+        return None  
+    summe = 0
+
+    for zahl in zahlen:
+        summe += zahl
+    durchschnitt = summe/len(zahlen)
+    return durchschnitt
+
+c)
+zahlen_liste = [1, 2, 3, 4, 5]
+
+d), e)
+durchschnitt = berechne_durchschnitt(zahlen_liste)
+if durchschnitt is not None:
+    print(f"Der Durchschnitt der Zahlen beträgt: {durchschnitt}")
+else:
+    print("Die Liste ist leer, daher kann der Durchschnitt nicht berechnet werden.")
+   
+
+Case Study 5.12.C.01
+
+# Liste von Produkten und Preisen
+produkte = [
+    ("Laptop", 999.00),
+    ("Smartphone", 599.00),
+    ("Kopfhörer", 149.00),
+    ("Smartwatch", 249.00),
+    ("Tablet", 399.00),
+    ("E-Book-Reader", 129.00),
+    ("Fitness-Tracker", 79.00),
+    ("Bluetoothlautsprecher", 89.00),
+    ("Powerbank", 39.00),
+    ("Webcam", 59.00)
+]
+
+# a) Funktion, die den Durchschnittspreis berechnet
+def durchschnittspreis(preise):
+    if not preise:
+        return None
+    return sum(preise) / len(preise)
+
+# b) Funktion, die Produkte filtert, die mit einem bestimmten Buchstaben beginnen
+def produkt_filter(produktliste, buchstabe):
+    return list(filter(lambda produkt: produkt.startswith(buchstabe), produktliste))
+
+# c) Rekursive Funktion, die den höchsten Preis findet
+def max_preis(preise):
+    if not preise:
+        return None
+    if len(preise) == 1:
+        return preise[0]
+    max_rest = max_preis(preise[1:])
+    return preise[0] if preise[0] > max_rest else max_rest
+
+# d) Funktion, die den Preis mit Mehrwertsteuer berechnet
+def preis_mit_steuer(preis, steuersatz=19):
+    return preis * (1 + steuersatz / 100)
+
+# e) Lambda-Funktion mit map(), um die Preise um einen Prozentsatz zu erhöhen
+def preise_erhoehen(produktpreise, prozentsatz):
+    return list(map(lambda preis: preis * (1 + prozentsatz / 100), produktpreise))
+
+# f) Funktion, die eine Produktliste schön formatiert ausgibt
+def drucke_produktliste(produktliste):
+    for produkt in produktliste:
+        print(produkt)
+
+
+Übung 5.12.Ü.01
+
+def filtere_gerade_zahlen(zahlen_liste):
+    return list(filter(lambda x: x%2 == 0, zahlen_liste))
+
+zahlen = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+gerade_zahlen = filtere_gerade_zahlen(zahlen)
+
+print(gerade_zahlen)
+
+#Variante:
+
+def filtere_gerade_zahlen(zahlen_liste):
+    gerade_zahlen = list(filter(lambda x: x % 2 == 0, zahlen_liste))
+    return gerade_zahlen
+
+test_zahlen = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+gefilterte_gerade_zahlen = filtere_gerade_zahlen(test_zahlen)
+print(gefilterte_gerade_zahlen)
+
+
+Übung 6.2.Ü.01
+
+a), b):
+import math
+radius = 7
+umfang = 2 * math.pi * radius
+print(umfang)
+
+c)
+def fahrenheit_zu_celsius(fahrenheit):
+    return (fahrenheit - 32) * 5/9
+
+fahrenheit_zu_celsius(68)
+
+#Variante:
+
+def fahrenheit_zu_celsius(fahrenheit):
+    celsius = (fahrenheit - 32) * 5 / 9
+    return celsius
+
+temperatur_in_celsius = fahrenheit_zu_celsius(68)
+print(temperatur_in_celsius)
+
+d)
+for i in range(1, 6):
+    print(i)
+
+
+Übung 6.3.Ü.01
+
+a), b)
+import random, math 
+
+zufallszahl = random.randint(1, 100)
+
+c)
+def quadratwurzel(z):
+    return math.sqrt(z)
+
+d)
+if z > 50:
+    print(f"Quadratwurzel von {zahl} ist {quadratwurzel(zahl)}")
+else:
+    print("Zahl ist 50 oder kleiner.")
+
+e)
+for i in range(1, 6):
+    print(f"Quadratwurzel von {i} ist {quadratwurzel(i)}")
+
+
+Übung 6.3.Ü.02
+
+a)
+import random
+zufallszahl = random.randint(1, 10)
+
+b)
+def berechne_quadrat(zahl):
+    return zahl ** 2
+
+c)
+if zufallszahl > 5:
+   print(f"Das Quadrat von {zufallszahl} ist {ergebnis}.")
+else:
+   print(f"Die Zufallszahl {zufallszahl} ist kleiner oder gleich 5.")
+
+d)
+for i in range(1, zufallszahl + 1):
+    print(i)
+
+
+Übung 6.5.Ü.01
+
+a), b)
+import random
+import time
+
+def wurfeln():
+    return random.randint(1, 6)
+c)
+aktueller_timestamp():
+    return time.time()
+
+d), e)
+for i in range(5):
+    print("Wurf:", wuerfeln(), "Timestamp:", aktueller_timestamp())
+    time.sleep(2)
+      
+
+Übung 7.1.Ü.01
+
+a)
+import random
+
+zufallszahlen = [random.randint(1, 100)] for _inrange(10)]
+
+b)
+def sortiere_und_zähle(liste):
+    liste.sort()
+    return len(liste)
+
+c)
+zahlen_mit_quadrat = [(zahl, zahl**2) for zahl in zufallszahlen]
+
+d)
+for zahl, quadrat in zahlen_mit_quadrat:
+    print(f"Die Zahl {zahl} hat das Quadrat {quadrat}")
+
+e)
+anzahl_elemente = sortiere_und_zähle(zufallszahlen)
+if anzahl_elemente > 5:
+    print("Mehr als 5 Elemente")
+else:
+    print("5 oder weniger Elemente")
+
+
+Übung 7.1.Ü.02
+
+a)
+import random
+import math
+
+b)
+def erzeuge_zufallszahlen_liste(anzahl, max_wert):
+    return [random.randint(1, max_wert) for _ in range(anzahl)]
+
+c)
+def berechne_durchschnitt(liste):
+    return sum(liste) / len(liste) if liste else 0
+
+d)
+def sortiere_und_teile(liste):
+    liste.sort()  
+    mitte = len(liste) // 2
+    if len(liste) % 2 == 0:
+        return liste[:mitte], liste[mitte:]
+    else:
+        return liste[:mitte+1], liste[mitte+1:]
+
+e)
+zufallszahlen = erzeuge_zufallszahlen_liste(10, 100)
+
+f)
+print("Erzeugte Zufallszahlen:", zufallszahlen)
+
+g)
+durchschnitt = berechne_durchschnitt(zufallszahlen)
+print("Durchschnitt der Zufallszahlen:", durchschnitt)
+
+h)
+erste_haelfte, zweite_haelfte = sortiere_und_teile(zufallszahlen)
+print("Erste Hälfte:", erste_haelfte)
+print("Zweite Hälfte:", zweite_haelfte)
+
+
+Transferaufgabe 7.3.A.01
+
+a)
+import random
+import math
+
+b)
+def erzeuge_zufallszahlen_liste(n):
+    return [random.randint(1, 100) for _in range(n)]
+
+c)
+def berechne_wurzeln(liste):
+    return [math.sqrt(zahl) for zahl in liste]
+
+d)
+def sortiere_und_erzeuge_tupel(liste):
+    tupel_liste = [(zahl, math.sqrt(zahl)) for zahl in liste]
+    return sorted(tupel_liste, key=lambda x: x[1])
+
+e)
+def erstelle_dictionary(tupel_liste):
+    return {tupel[0]: tupel[1] for tupel in tupel_liste}
+
+f)
+def main():
+
+    zufallszahlen = erzeuge_zufallszahlen_liste(10)
+    wurzeln_liste = berechne_wurzeln(zufallszahlen)
+    tupel_liste = sortiere_und_erzeuge_tupel(zufallszahlen)
+    dictionary = erstelle_dictionary(tupel_liste)
+    print(dictionary)
+main()
+    
+
+Übung 8.5.Ü.01
+
+a), c)
+def speichere_daten(personen_liste):
+    try:
+        with open('personen.txt', 'w') as datei:
+            for name, alter in personen_liste:
+                datei.write(f"{name}: {alter}\n")
+    except Exception as e:
+        print(f"Ein Fehler ist aufgetreten beim Speichern der Daten: {e}")
+
+b), c)
+def lade_daten():
+    try:
+        personen = []
+        with open('personen.txt', 'r') as datei:
+            for zeile in datei:
+                name, alter = zeile.strip().split(': ')
+                personen.append({'Name': name, 'Alter': int(alter)})
+        return personen
+    except Exception as e:
+        print(f"Ein Fehler ist aufgetreten beim Laden der Daten: {e}")
+        return []
+
+d)
+def main():
+    personen_liste = [('Anna', 30), ('Bernd', 25), ('Carla', 20)]
+    speichere_daten(personen_liste)
+    geladene_daten = lade_daten()
+    if geladene_daten:
+        for person in geladene_daten:
+            print(f"Name: {person['Name']}, Alter: {person['Alter']}")
+    else:
+        print("Keine Daten geladen.")
+
+if __name__ == "__main__":
+    main()
+
+
+Übung 8.5.Ü.02
+
+a), c)
+def speichere_daten(studenten_daten):
+    try:
+        with open('studentendaten.txt', 'w') as datei:
+            for student in studenten_daten:
+                zeile = f"Name: {student[0]}, Matrikelnummer: {student[1]}, Studiengang: {student[2]}\n"
+                datei.write(zeile)
+    except IOError:
+        print("Fehler beim Speichern der Datei.")
+    
+
+b), c)
+def lade_daten():
+    try:
+        studenten_daten = []
+        with open('studentendaten.txt', 'r') as datei:
+            for zeile in datei:
+                name, matrikelnummer, studiengang = zeile.strip().split(', ')
+                student = {
+                    "Name": name.split(": ")[1],
+                    "Matrikelnummer": matrikelnummer.split(": ")[1],
+                    "Studiengang": studiengang.split(": ")[1]
+                }
+                studenten_daten.append(student)
+        return studenten_daten
+    except IOError:
+        print("Fehler beim Speichern der Datei.")
+        return []
+
+
+Case Study 8.7.C.01
+
+import json
+
+def speichere_kontakt(name, email, telefonnummer):
+
+    kontakt = {'Name': name, 'E-Mail': email, 'Telefonnummer': telefon}
+    try:
+        with open('kontakte.json', 'r+') as file:
+            daten = json.load(file)
+            daten.append(kontakt)
+            file.seek(0)
+            json.dump(daten, file, indent=4)
+    except (FileNotFoundError, json.JSONDecodeError):
+        with open('kontakte.json', 'w') as file:
+            json.dump([kontakt], file, indent=4)
+        print("Neue Datei wurde erstellt, da keine vorhanden war.")
+
+def lade_kontakte():
+    try:
+        with open('kontakte.json', 'r') as file:
+            return json.load(file)
+    except (FileNotFoundError, json.JSONDecodeError):
+        print("Fehler beim Laden der Kontakte. Datei existiert nicht oder ist beschädigt.")
+        return []
+
+def benutzeroberflaeche():
+    while True:
+        aktion = input("Möchten Sie einen neuen Kontakt speichern (s) oder vorhandene Kontakte anzeigen (a)? (s/a/beenden): ")
+        if aktion.lower() == 'beenden':
+            break
+        elif aktion.lower() == 's':
+            name = input("Name: ")
+            email = input("E-Mail: ")
+            telefon = input("Telefonnummer: ")
+            speichere_kontakt(name, email, telefon)
+            print("Kontakt gespeichert.")
+        elif aktion.lower() == 'a':
+            kontakte = lade_kontakte()
+            if kontakte:
+                for kontakt in kontakte:
+                    print(f"Name: {kontakt['Name']}, E-Mail: {kontakt['E-Mail']}, Telefonnummer: {kontakt['Telefonnummer']}")
+            else:
+                print("Keine Kontakte gefunden.")
+        else:
+            print("Ungültige Eingabe.")
+
+if __name__ == "__main__":
+    benutzeroberflaeche()
+
+
+Übung 8.7.Ü.01
+
+a)
+einkaufsliste = ["Brot", "Milch", "Eier", "Käse", "Tomaten"]
+
+b)
+def einkauf_hinzufuegen(lebensmittel):
+    if lebensmittel in einkaufsliste:
+       print("Lebensmittel bereits in der Liste!")
+    else:
+       einkaufsliste.append(lebensmittel)
+       print(f"{lebensmittel} wurde zur Einkaufsliste hinzugefügt.")
+
+c)
+for i in range(3):
+    neues_lebensmittel = input("Gib ein neues Lebensmittel ein, das zur Liste hinzugefügt werden soll.")
+    einkauf_hinzufuegen(neues_lebensmittel)
+
+d), e)
+try:
+    with open("einkaufsliste.txt", "w") as datei:
+        for lebensmittel in einkaufsliste:
+            datei.write(lebensmittel + "\n")
+
+except Exception as e:
+    print(f"Ein Fehler ist aufgetreten: {e}")
+
+f)
+try:
+    with open("einkaufsliste.txt", "r") as datei:
+        inhalt = datei.readlines()
+        print("Einkaufsliste")
+        for lebensmittel in inhalt:
+            print(lebensmittel.strip())
+
+except Exception as e:
+    print(f"Ein Fehler ist aufgetreten beim Lesen der Datei": {e}")
+
+
+Übung 8.7.Ü.02
+
+import json
+
+a)
+alter = 39
+
+b)
+hobbies = ["wandern", "joggen", "radfahren"]
+
+c)
+lieblingsfarben = ("blau", "grün", "türkis")
+
+d)
+for hobby in hobbies:
+    print(f"Eines meiner Hobbies ist: {hobby}.")
+
+e)
+def jahre_bis_rente(alter):
+    rente = 65
+    return rente - alter
+
+f)
+daten = {"Hobbies": hobbies, "Lieblingsfarben": lieblingsfarben}
+
+try:
+    with open("persoenliche_daten.json", "w", encoding='utf-8') as datei:
+        json.dump(daten, file, ensure_ascii=False, indent=4)
+
+except Exception as e:
+    print(f"Ein Feler ist aufgetreten beim Speichern der Daten: {e})
+
+
+Übung 8.7.Ü.03
+
+import json
+
+a)
+meine_freunde = ["Ceci", "Jule", "Verena", "Oli", "Gaetan"]
+
+b), e), f)
+try:
+    with open("freunde.txt", "w") as file:
+        json.dump(meine_freunde, file)
+
+except Exception as e:
+    print(f"Ein Feler ist aufgetreten beim Speichern der Daten: {e})
+
+c), e), f)
+try:
+    with open("freunde.txt", "r") as file:
+    geladene_liste = json.load(file)
+    print("Geladene Freunde Liste:", geladene_liste)
+
+except Exception as e:
+    print(f"Ein Fehler ist aufgetreten beim Laden der Liste: {e}")
+
+d), e), f)
+try:
+    with open("freunde.txt", "r+") as file:
+        freunde = json.load(file)
+        freunde.append("Felix")
+        file.seek(0)  # Zurück zum Anfang der Datei gehen
+        json.dump(freunde, file)
+        file.truncate()  # Entfernt überschüssige Daten am Ende der Datei
+    print("Neuer Name wurde erfolgreich hinzugefügt und gespeichert.")
+
+except Exception as e:
+    print(f"Ein Fehler ist aufgetreten beim Aktualisieren der Liste: {e}")
+
+
+Übung 9.3.Ü.01
+
+import json
+
+a)
+text = "Hier ist ein Beispieltext mit einem Emoji: \U0001F600 und einem Zeilenumbruch\nHier ist der zweite Teil des Textes, der {0} enthält."
+
+b)
+print(text.format("variable Teile"))
+
+c)
+try:
+    with open(beispiel.txt, 'r', encoding="utf-8") as file:
+        datei_inhalt = file.read()
+        print(datei_inhalt)
+except FileNotFoundError:
+    print("\nFehler: Die Datei 'beispiel.txt' wurde nicht gefunden.")
+
+d)
+def speichere_json(objekt, dateiname):
+    try:
+        with open(dateiname, 'w', encoding='utf-8') as json_file:
+            json.dump(objekt, json_file, ensure_ascii=False, indent=4)
+
+mein_dict = {"name": "Max", "alter": 28, "beruf": "Softwareentwickler"}
+speichere_json(mein_dict, 'mein_dict.json')
+
+        print(f"\nDas Objekt wurde erfolgreich in die Datei '{dateiname}' gespeichert.")
+    except Exception as e:
+        print(f"\nFehler beim Speichern der Datei: {e}")
+
+
+Übung 9.3.Ü.02
+
+import json
+def zaehle_wort(text, wort):
+    return text.lower().count(wort.lower())
+def ersetze_wort(text, alt, neu):
+    return text.replace(alt, neu)
+def teile_in_saetze(text):
+    return text.split('.')
+def speichere_als_json(dateiname, daten):
+    with open(dateiname, 'w', encoding='utf-8') as file:
+        json.dump(daten, file, ensure_ascii=False, indent=4)
+try:
+    with open('tagebuch.txt', 'r', encoding='utf-8') as file:
+        inhalt = file.read()
+except FileNotFoundError:
+    print("Die Datei wurde nicht gefunden.")
+else:
+    wort_vorkommen = zaehle_wort(inhalt, 'traurig')
+    print(f"Das Wort 'traurig' kommt {wort_vorkommen} Mal vor.")
+    
+    aktualisierter_text = ersetze_wort(inhalt, 'traurig', 'glücklich')
+    
+    with open('tagebuch_neu.txt', 'w', encoding='utf-8') as neue_datei:
+        neue_datei.write(aktualisierter_text)
+    
+    saetze = teile_in_saetze(aktualisierter_text)
+    speichere_als_json('tagebuch_saetze.json', saetze)
+
+
+Transferaufgabe 9.7.A.01
+
+import re
+import json
+
+a)
+def lese_zeichen_aus_datei(dateiname):
+    with open(dateiname, 'r', encoding='utf-8') as file:
+        return file.read()
+
+b)
+def finde_grossbuchstaben_wörter(text):
+    return re.findall(r'\b[A-ZÄÖÜ][a-zäöüß]*', text)
+
+Variante chatGPT:
+def finde_grossbuchstaben_wörter(text):
+    wörter = re.findall(r'\b[A-ZÄÖÜ][a-zäöüß]+\b', text)
+    return wörter
+
+c)
+def zähle_wörter(wörter):
+    wort_zähler = {}
+    for wort in wörter:
+        if wort in wort_zähler:
+            wort_zähler[wort] += 1
+        else:
+            wort_zähler[wort] = 1
+    return wort_zähler
+
+Variante chatGPT:
+def zähle_wörter(wörter):
+    wort_zähler = {}
+    for wort in wörter:
+        wort_zähler[wort] = wort_zähler.get(wort, 0) + 1
+    return wort_zähler
+
+d)
+def speichere_in_json(dictionary, dateiname):
+    try:
+        with open(dateiname, 'w', encoding='utf-8') as file:
+            json.dump(dictionary, file, ensure_ascii=False, indent=4)
+        print(f"Das Dictionary wurde erfolgreich in {dateiname} gespeichert.")
+    except Exception as e:
+        print(f"Fehler beim Speichern der JSON-Datei: {e}")
+      
+oder nur:
+def speichere_als_json(dictionary, dateiname):
+    with open(dateiname, 'w', encoding='utf-8') as datei:
+        json.dump(dictionary, datei, ensure_ascii=False, indent=4)
+
+e)   
+def lese_json(dateiname):
+    with open(dateiname, 'r', encoding='utf-8') as file:
+        inhalt = json.load(file)
+        print(inhalt)
+
+Hauptprogramm
+
+text = lese_zeichen_aus_datei('textdatei.txt')
+wörter = finde_grossbuchstaben_wörter(text)
+wort_zähler = zähle_wörter(wörter)
+speichere_als_json(wort_zähler, 'wort_zähler.json')
+lese_json('wort_zähler.json')
+
+
+Übung 9.7.Ü.01
+
+a)
+text = "Hier ist ein Beispieltext mit einigen besonderen Zeichen: \nNeue Zeile, \tTabulator, \\Backslash, \u2764Herz Emoji, \U0001F600Grinsendes Gesicht."
+
+b)
+gesuchtes_wort = input("Bitte gib das Wort ein, nach dem gesucht werden soll: ")
+wortanzahl = text.count(gesuchtes_wort)
+print(f"Das Wort '{gesuchtes_wort}' kommt {wortanzahl} Mal vor.")
+
+c)
+zu_ersetzendes_wort = input("Bitte gib das Wort ein, das ersetzt werden soll: ")
+ersatzwort = input("Bitte gib das Ersatzwort ein: ")
+modifizierter_text = text.replace(zu_ersetzendes_wort, ersatzwort)
+print("Modifizierter Text:")
+print(modifizierter_text)
+
+d)
+with open('modifizierter_text.txt', 'w', encoding='utf-8') as file:
+    file.write(modifizierter_text)
+
+e)
+import json
+
+try:
+    with open('daten.json', 'r', encoding='utf-8') as file:
+        daten = json.load(file)
+        print("Inhalt der 'daten.json':")
+        print(daten)
+except FileNotFoundError:
+    print("Die Datei 'daten.json' wurde nicht gefunden.")
+
+
+Übung 9.7.Ü.02
+
+a)
+text = "Das ist ein Beispieltext mit einem Unicode-Zeichen: " + chr(8364)
+
+b)
+text_with_newline = text + "\nDies ist eine neue Zeile."
+
+c)
+anzahl_e = text.count('e')
+print((f"Das Zeichen 'e' kommt {anzahl_e} Mal vor.")
+
+d)
+string = ["Apfel", "Birne", "Kiwi", "Banane"]
+verbundener_string = ', '.join(string_liste)
+print(verbundener_string)
+
+e)
+with open('beispieltext.txt', 'w', encoding='utf-8') as file:
+    file.write(text)
+
+f), g)
+try:
+    with open('beispieltext.txt', 'r', encoding='utf-8') as file:
+        gelesener_text = file.read()
+        print(gelesener_text)
+except FileNotFoundError:
+    print("Die Datei wurde nicht gefunden.")
+
+g)
+import json
+
+data = {
+    "name": "Max",
+    "alter": 30,
+    "stadt": "Berlin"
+}
+
+with open('data.json', 'w', encoding='utf-8') as json_file:
+    json.dump(data, json_file, ensure_ascii=False, indent=4)
+
+try:
+    with open('data.json', 'r', encoding='utf-8') as json_file:
+        loaded_data = json.load(json_file)
+    print("Geladene Daten aus der JSON-Datei:", loaded_data)
+except FileNotFoundError:
+    print("Die JSON-Datei wurde nicht gefunden.")
+except json.JSONDecodeError:
+    print("Fehler beim Dekodieren der JSON-Datei.")
+except Exception as e:
+    print(f"Es ist ein Fehler beim Laden der JSON-Datei aufgetreten: {e}")
+
+
+Transferaufgabe 9.7.A.02
+
+import re
+
+def berechne_mwst(preis):
+    return preis * 1.19
+
+def ist_gueltiger_preis(preis):
+    try:
+        float(preis)  # Attempt to convert to float
+        return True
+
+    except ValueError:
+        return False 
+
+def ist_gueltiger_name(name):
+    return bool(re.match(r'^[\w\s]+$', name))
+
+produkte = []
+
+
+try: 
+    with open('produkte.txt', 'r') as file:
+        next(file)  # Skip the header line
+
+        for line in file:
+            produkt, preis_str = line.strip().split(',')
+
+            if not ist_gueltiger_preis(preis_str):
+                print(f"Warnung: Ungültiger Preis für {produkt}. Überspringe Produkt.")
+                continue
+
+            if not ist_gueltiger_name(produkt):
+                print(f"Warnung: Ungültiger Produktname '{produkt}'. Überspringe Produkt.")
+                continue
+
+            preis = float(preis_str)
+            produkte.append((produkt, preis, berechne_mwst(preis)))
+
+    with open('produkte_mit_mwst.txt', 'w') as file:
+            file.write('Produkt,Preis,MwSt\n')
+            for produkt in produkte:
+                file.write(f"{produkt[0]},{produkt[1]:.2f},{produkt[2]:.2f}\n")
+except IOError:
+    print("Fehler beim Lesen der Datei.")
+
+
+Übung 9.7.Ü.02
+
+import json
+
+# a) Text mit Unicode-Zeichen definieren (z.B. das Zeichen 🐍 – Python-Schlange)
+text = "Dies ist ein Test mit einem Unicode-Zeichen: " + chr(0x1F40D)  # 🐍
+
+# b) Zeilenumbruch hinzufügen
+text += "\nDas ist eine neue Zeile."
+
+# c) Zählen, wie oft ein bestimmtes Zeichen vorkommt (z.B. der Buchstabe "e")
+anzahl_e = text.count("e")
+print(f"Anzahl der Buchstaben 'e': {anzahl_e}")
+
+# d) Liste mit Strings und Verwendung von .join()
+string_liste = ["Apfel", "Banane", "Kirsche"]
+kombinierter_string = ", ".join(string_liste)
+print("Kombinierter String:", kombinierter_string)
+
+# e) Text in einer Datei speichern
+dateiname = "mein_text.txt"
+with open(dateiname, 'w', encoding='utf-8') as datei:
+    datei.write(text)
+
+# f) Text aus Datei lesen und ausgeben
+try:
+    with open(dateiname, 'r', encoding='utf-8') as datei:
+        gelesener_text = datei.read()
+        print("Gelesener Text aus Datei:")
+        print(gelesener_text)
+except Exception as e:
+    print("Fehler beim Lesen der Datei:", e)
+
+# g) (ist schon in f) umgesetzt: try-except zum Abfangen von Fehlern)
+
+# h) JSON: Dictionary speichern und laden
+daten = {
+    "name": "Max",
+    "alter": 25,
+    "sprache": "Python",
+    "unicode": chr(0x1F609)  # 😉
+}
+
+# Dictionary in Datei schreiben
+json_dateiname = "daten.json"
+with open(json_dateiname, 'w', encoding='utf-8') as json_datei:
+    json.dump(daten, json_datei, ensure_ascii=False, indent=4)
+
+# Dictionary wieder aus Datei laden
+try:
+    with open(json_dateiname, 'r', encoding='utf-8') as json_datei:
+        geladene_daten = json.load(json_datei)
+        print("Geladene Daten aus JSON-Datei:")
+        print(geladene_daten)
+except Exception as e:
+    print("Fehler beim Lesen der JSON-Datei:", e)
+
+
+Übung 10.3.Ü.01
+
+import os
+
+a)
+def erstelle_verzeichnis(verzeichnisname):
+    if not os.path.exists(verzeichnisname):
+        os.makedirs(verzeichnisname)
+        print(f"Verzeichnis '{verzeichnisname}' wurde erstellt.")
+    else:
+        print(f"Verzeichnis '{verzeichnisname}' existiert bereits.")
+
+b)
+def speichere_text_in_datei(dateiname, text):
+    try:
+        with open(dateiname, 'w', encoding='utf-8') as datei:
+            datei.write(text)
+        print(f"Text wurde in '{dateiname}' gespeichert.")
+    except Exception as e:
+        print(f"Fehler beim Schreiben in die Datei: {e}")
+
+c)
+def lese_datei(dateiname):
+    try:
+        with open(dateiname, 'r', encoding='utf-8') as datei:
+            inhalt = datei.read()
+            print(f"Inhalt von '{dateiname}':\n{inhalt}")
+    except FileNotFoundError:
+        print(f"Datei '{dateiname}' wurde nicht gefunden.")
+    except Exception as e:
+        print(f"Fehler beim Lesen der Datei: {e}")
+
+d)
+def liste_dateien_in_verzeichnis(verzeichnisname):
+    try:
+        dateien = os.listdir(verzeichnisname)
+        print(f"Dateien im Verzeichnis '{verzeichnisname}':")
+        for datei in dateien:
+            print(datei)
+    except Exception as e:
+        print(f"Fehler beim Auflisten der Dateien: {e}")
+
+# e) Hauptprogramm
+def main():
+    verzeichnis = "MeineDaten"
+    dateiname = os.path.join(verzeichnis, "beispiel.txt")
+    text = "Hallo! Dies ist ein Beispieltext für die Datei."
+
+    erstelle_verzeichnis(verzeichnis)
+    speichere_text_in_datei(dateiname, text)
+    lese_datei(dateiname)
+    liste_dateien_in_verzeichnis(verzeichnis)
+
+# Hauptprogramm ausführen
+if __name__ == "__main__":
+    main()
+
+
+Übung 10.3.Ü.02
+
+a)
+import os
+
+def erstelle_datei(dateiname, inhalt, verzeichnis='.'):
+    voller_pfad = os.path.join(verzeichnis, dateiname)
+    try:
+        with open(voller_pfad, 'w') as datei:
+            datei.write(inhalt)
+        print(f"Datei '{dateiname}' wurde erfolgreich erstellt.")
+    except Exception as e:
+        print(f"Fehler beim Erstellen der Datei '{dateiname}': {e}")
+    except PermissionError:
+        print(f"Keine Schreibberechtigung für '{voller_pfad}'.")
+
+Beispielaufruf
+
+erstelle_datei('test.txt', 'Das ist ein Test.', 'meinVerzeichnis')
+
+b)
+def listdir_filter(verzeichnis, endung):
+    return [datei for datei in os.listdir(verzeichnis) if datei.endswith(endung)]
+
+Beispielaufruf
+
+print(listdir_filter('.', '.txt'))
+
+c)
+def umbenennen_dateien(verzeichnis, alte_endung, präfix):
+    for datei in os.listdir(verzeichnis):
+        if datei.endswith(alte_endung):
+            neuer_name = präfix + datei
+            os.rename(os.path.join(verzeichnis, datei), os.path.join(verzeichnis, neuer_name))
+    print(f"Dateien wurden umbenannt.")
+
+Beispielaufruf
+
+umbenennen_dateien('.', '.txt', 'neu_')
+
+d)
+import json
+
+def json_speichern(daten, dateiname):
+    with open(dateiname, 'w') as datei:
+        json.dump(daten, datei)
+
+Beispielaufruf
+
+meine_daten = [{'name': 'Anna', 'alter': 28}, {'name': 'Bernd', 'alter': 35}]
+json_speichern(meine_daten, 'daten.json'
+
+e)
+def json_laden(dateiname):
+    with open(dateiname, 'r') as datei:
+        return json.load(datei)
+
+Beispielaufruf
+
+geladene_daten = json_laden('daten.json')
+print(geladene_daten)
+
+f)
+import re
+def regex_suche(verzeichnis, regex):
+    passende_dateien = []
+    for datei in os.listdir(verzeichnis):
+        if datei.endswith('.txt'):
+            with open(os.path.join(verzeichnis, datei), 'r') as f:
+                inhalt = f.read()
+                if re.search(regex, inhalt):
+                    passende_dateien.append(datei)
+    return passende_dateien
+
+Beispielaufruf
+
+print(regex_suche('.', r'\bTest\b'))
+
+Übung 10.3.Ü.03
+
+import os
+import json
+
+
+a) Verzeichnis erstellen und Daten speichern
+
+verzeichnis = 'meine_daten'
+if not os.path.exists(verzeichnis):
+    os.makedirs(verzeichnis)
+daten = [
+    {'name': 'Max Mustermann', 'alter': 30, 'beruf': 'Ingenieur'},
+    {'name': 'Erika Musterfrau', 'alter': 25, 'beruf': 'Architektin'},
+    {'name': 'John Doe', 'alter': 40, 'beruf': 'Lehrer'}
+]
+with open(os.path.join(verzeichnis, 'daten.json'), 'w') as datei:
+    json.dump(daten, datei)
+
+b) Daten lesen und auf der Konsole ausgeben
+
+try:
+    with open(os.path.join(verzeichnis, 'daten.json'), 'r') as datei:
+        gelesene_daten = json.load(datei)
+        print(gelesene_daten)
+except FileNotFoundError:
+    print("Die Datei wurde nicht gefunden.")
+
+
+c) Daten aktualisieren
+
+def aktualisiere_daten():
+    name = input("Name: ")
+    alter = input("Alter: ")
+    beruf = input("Beruf: ")
+    neuer_eintrag = {'name': name, 'alter': alter, 'beruf': beruf}
+
+    try:
+        with open(os.path.join(verzeichnis, 'daten.json'), 'r+') as datei:
+            daten = json.load(datei)
+            daten.append(neuer_eintrag)
+            datei.seek(0)
+            json.dump(daten, datei)
+    except FileNotFoundError:
+        print("Die Datei wurde nicht gefunden.")
+aktualisiere_daten()
+
+
+Übung 11.6.Ü.01
+
+from tkinter import Tk, Label, Entry, Button
+def loesche_text():
+    entry_widget.delete(0, 'end')
+def schliesse_fenster():
+    fenster.destroy()
+fenster = Tk()
+fenster.title('Mein Tkinter Programm')
+
+
+Erstellen des Label-Widgets
+
+label_widget = Label(fenster, text="Hallo Welt!", font=('Arial', 14))
+label_widget.pack()
+
+Erstellen des Entry-Widgets
+
+entry_widget = Entry(fenster)
+entry_widget.pack()
+
+Liste von Button-Texten und zugehörigen Funktionen
+
+buttons = [("Text löschen", loesche_text), ("Fenster schließen", schliesse_fenster)]
+
+Erstellen und Einfügen der Buttons basierend auf der Liste
+
+for text, funktion in buttons:
+    button = Button(fenster, text=text, command=funktion)
+    button.pack(side='bottom', pady=5)
+fenster.mainloop()
+
+
+Übung 11.6.Ü.02
+    
+#Import des Tkinter-Moduls
+
+from tkinter import Tk, Label, Button
+
+a) Initialisierung des Hauptfensters
+
+fenster = Tk()
+fenster.title('Mein GUI')
+
+
+e) Verhindert das Ändern der Fenstergröße
+
+fenster.resizable(False, False)
+
+
+b) Erstellung und Konfiguration des Labels
+
+label = Label(fenster, text='Willkommen zu deinem GUI!', font=('Arial', 16), fg='blue', bg='yellow')
+label.pack(pady=20)  # Vertikaler Abstand zum Fensterrand
+
+
+c), d) Erstellung und Konfiguration der Schaltfläche
+
+def button_klick():
+    label.config(text='Button wurde geklickt!') # Ändert den Text des Labels
+
+button = Button(fenster, text='Klick mich!', command=button_klick)
+button.pack(pady=10)  # Vertikaler Abstand zum Label
+
+#Endlosschleife zur Anzeige des Fensters
+
+fenster.mainloop()
+
+
+Transferaufgabe 11.11.A.01
+
+from tkinter import Tk, Label, Button, Entry, Radiobutton, Text, StringVar, END
+from datetime import datetime
+
+def aktuelle_zeit_als_string():
+    return datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+
+def begruessung():
+    name = name_entry.get()
+    zeit = zeit_var.get()
+    begruessungstext = f"{zeit}, {name}!"
+    begruessungslabel.config(text=begruessungstext)
+    log.insert(END, f"{aktuelle_zeit_als_string()}: {begruessungstext}\n")
+
+app = Tk()
+app.title("Begrüßungs-App")
+
+name_entry = Entry(app)
+name_entry.grid(row=0, column=1, padx=10, pady=10)
+
+begruessungslabel = Label(app, text="", font=('Arial', 16))
+begruessungslabel.grid(row=1, column=0, columnspan=2, padx=10, pady=10)
+
+begrussungsbutton = Button(app, text="Begrüßen", command=begruessung)
+begrussungsbutton.grid(row=0, column=2, padx=10, pady=10)
+
+zeit_var = StringVar()
+zeit_var.set("Guten Tag")
+
+Radiobutton(app, text="Guten Morgen", variable=zeit_var, value="Guten Morgen").grid(row=2, column=0)
+Radiobutton(app, text="Guten Tag", variable=zeit_var, value="Guten Tag").grid(row=2, column=1)
+Radiobutton(app, text="Guten Abend", variable=zeit_var, value="Guten Abend").grid(row=2, column=2)
+
+log = Text(app, height=10, width=50)
+log.grid(row=3, column=0, columnspan=3, padx=10, pady=10)
+
+app.mainloop()
+
+
+Übung 11.11.Ü.01
+
+from tkinter import Tk, Label, Entry, Button
+
+def ok_action():
+    print(entry_widget.get())
+
+def cancel_action():
+    fenster.destroy()
+
+fenster = Tk()
+fenster.title("Mein erstes GUI-Programm")
+
+label_widget = Label(fenster, text="Willkommen zu meinem Programm!", font=('Arial', 14), bg='yellow', fg='blue')
+label_widget.grid(row=0, column=0, columnspan=2)
+
+entry_widget = Entry(fenster, width=20)
+entry_widget.grid(row=1, column=0, columnspan=2)
+
+ok_button = Button(fenster, text="OK", command=ok_action)
+ok_button.grid(row=2, column=0)
+
+cancel_button = Button(fenster, text="Abbrechen", command=cancel_action)
+cancel_button.grid(row=2, column=1)
+
+fenster.mainloop()
+
+
+Übung 11.11.Ü.02
+
+from tkinter import *
+
+def farbe_aendern():
+    wahl = farbwahl.get()
+    if wahl == 'A':
+        fenster.config(bg='red')
+    elif wahl == 'B':
+        fenster.config(bg='green')
+    elif wahl == 'C':
+        fenster.config(bg='blue')
+
+def zuruecksetzen():
+    fenster.config(bg='SystemButtonFace')
+    farbwahl.set(None)
+
+fenster = Tk()
+fenster.title("Farbwahl Quiz")
+
+farbwahl = StringVar(value=None)
+
+rb_rot = Radiobutton(fenster, text="Rot", variable=farbwahl, value='A')
+rb_gruen = Radiobutton(fenster, text="Grün", variable=farbwahl, value='B')
+rb_blau = Radiobutton(fenster, text="Blau", variable=farbwahl, value='C')
+btn_bestätigen = Button(fenster, text="Bestätigen", command=farbe_aendern)
+btn_zuruecksetzen = Button(fenster, text="Zurücksetzen", command=zuruecksetzen)
+
+rb_rot.grid(row=0, column=0)
+rb_gruen.grid(row=1, column=0)
+rb_blau.grid(row=2, column=0)
+btn_bestätigen.grid(row=3, column=0)
+btn_zuruecksetzen.grid(row=3, column=1)
+
+fenster.mainloop()
+
+
+Übung 11.13.Ü.01
+
+import tkinter as tk
+from tkinter import filedialog
+from threading import Thread
+
+def datei_laden():
+    def laden():
+        pfad = filedialog.askopenfilename()
+        if pfad:
+            with open(pfad, "r", encoding="utf-8") as file:
+                text = file.read()
+                text_widget.delete('1.0', tk.END)
+                text_widget.insert('1.0', text)
+    thread = Thread(target=laden)
+    thread.start()
+
+def auswahl_anzeigen():
+    ausgewaehlte_obstsorte = obst_var.get()
+    auswahl_label.config(text="Ausgewählt: " + ausgewaehlte_obstsorte)
+
+fenster = tk.Tk()
+fenster.title("Obstauswahl und Dateiöffner")
+
+obst_var = tk.StringVar()
+radiobuttons = [("Äpfel", "Äpfel"), ("Bananen", "Bananen"), ("Orangen", "Orangen")]
+for obst, value in radiobuttons:
+    rb = tk.Radiobutton(fenster, text=obst, variable=obst_var, value=value, command=auswahl_anzeigen)
+    rb.pack(anchor=tk.W)
+
+auswahl_label = tk.Label(fenster, text="Bitte wähle eine Obstsorte.")
+auswahl_label.pack()
+
+oeffnen_button = tk.Button(fenster, text="Datei öffnen", command=datei_laden)
+oeffnen_button.pack()
+
+text_widget = tk.Text(fenster, height=10, width=50)
+text_widget.pack()
+
+schliessen_button = tk.Button(fenster, text="Schließen", command=fenster.destroy)
+schliessen_button.pack()
+
+fenster.mainloop()
+
+
+Übung 12.3.Ü.01
+
+from tkinter import *
+
+def ändere_label_text():
+    label.config("Button wurde geklickt!")
+
+def aendere_label_farbe(farbe):
+    label.config(bg=farbe)
+
+def zeichne_canvas():
+    canvas.create_line(10, 10, 200, 50)
+    canvas.create_oval(50, 50, 150, 100, fill="yellow")
+
+fenster = Tk()
+fenster.titel = ("Mein GUI-Programm")
+
+label = Label(master=fenster, text="Hallo Welt!")
+label.pack()
+
+button = Button(master=fenster, text="Klick mich", command=ändere_label_text)
+button.pack()
+
+radiobutton_var = StringVar()
+radiobutton_var.set("rot")  # Setzt die Standardfarbe auf Rot
+
+radiobutton_rot = Radiobutton(master=fenster, text="Rot", variable=radiobutton_var, value="red", command=lambda: aendere_label_farbe("red"))
+radiobutton_rot.pack()
+
+radiobutton_blau = Radiobutton(master=fenster, text="Blau", variable=radiobutton_var, value="blue", command=lambda: aendere_label_farbe("blue"))
+radiobutton_blau.pack()
+
+canvas = Canvas(master=fenster, width=200, height=150)
+canvas.pack()
+zeichne_canvas()
+
+fenster.mainloop()
+
+
+Übung 12.3.Ü.02
+
+from tkinter import *
+
+farben_dict = {
+    "Rot": "red",
+    "Grün": "green",
+    "Blau": "blue"
+}
+
+def farbe_anzeigen():
+    ausgewaehlte_farbe = farbwahl.get()
+    farbanzeige_label.config(text=f"Du hast {ausgewaehlte_farbe} gewählt")
+    canvas.config(bg=farben_dict[ausgewaehlte_farbe])
+
+fenster = Tk()
+fenster.title("Farbwahl")
+
+# e) Kontrollvariable für Radiobuttons
+farbwahl = StringVar()
+farbwahl.set("Rot")  # Standardauswahl
+
+# Widgets
+# a) Label anzeigen
+label = Label(fenster, text="Wähle deine Lieblingsfarbe:")
+label.grid(row=0, column=0, columnspan=2)
+
+# b) Radiobuttons
+rot_rb = Radiobutton(fenster, text="Rot", variable=farbwahl, value="Rot")
+rot_rb.grid(row=1, column=0)
+
+gruen_rb = Radiobutton(fenster, text="Grün", variable=farbwahl, value="Grün")
+gruen_rb.grid(row=1, column=1)
+
+blau_rb = Radiobutton(fenster, text="Blau", variable=farbwahl, value="Blau")
+blau_rb.grid(row=1, column=2)
+
+#Variante von chatGPT:
+farben = ["Rot", "Grün", "Blau"]
+for i, farbe in enumerate(farben):
+    rb = tk.Radiobutton(root, text=farbe, variable=farbwahl, value=farbe)
+    rb.grid(row=1, column=i, padx=5, pady=5)
+
+# c) Bestätigungsbutton
+bestaetigen_button = Button(fenster, text="Bestätigen", command=farbe_anzeigen)
+bestaetigen_button.grid(row=2, column=0, columnspan=3)
+
+# c) Label für Ergebnis
+farbanzeige_label = Label(fenster, text="Ausgewählte Farbe: Rot")
+farbanzeige_label.grid(row=3, column=0, columnspan=3)
+
+# d) Canvas zum Farbwechsel
+canvas = Canvas(fenster, width=200, height=100, bg="red")
+canvas.grid(row=4, column=0, columnspan=3)
+
+fenster.mainloop()
+
+
+Übung 14.1.Ü.01
+
+class Auto:
+    def __init__(self, marke, modell, baujahr):
+        self.marke = marke
+        self.modell = modell
+        self.baujahr = baujahr
+        self.kilometerstand = 0
+
+
+    def fahren(self, kilometer):
+        self.kilometerstand += kilometer
+
+
+    def anzeigen(self):
+        print(f"Marke: {self.marke}, Modell: {self.modell}, Baujahr: {self.baujahr}, Kilometerstand: {self.kilometerstand}")
+
+
+# Erstellung von Auto-Objekten
+
+auto1 = Auto("Toyota", "Corolla", 2018)
+auto2 = Auto("Volkswagen", "Golf", 2020)
+
+
+# Nutzung der Methode 'fahren'
+
+auto1.fahren(15000)
+auto2.fahren(9000)
+
+
+# Anzeigen der Details der Autos
+
+auto1.anzeigen()
+auto2.anzeigen()
+
+
+Übung 14.1.Ü.02
+
+class Buch:
+    def __init__(self, titel, autor):
+        self.titel = titel
+        self.autor = autor
+        self.ausgeliehen = False
+
+
+    def ausleihen(self):
+        if self.ausgeliehen:
+            print("Buch bereits ausgeliehen")
+        else:
+            self.ausgeliehen = True
+            print(f"Das Buch '{self.titel}' von {self.autor} wurde ausgeliehen.")
+
+
+    def zurueckgeben(self):
+        if self.ausgeliehen:
+            self.ausgeliehen = False
+            print(f"Das Buch '{self.titel}' von {self.autor} wurde zurückgegeben.")
+        else:
+            print("Buch war nicht ausgeliehen")
+
+
+    def status(self):
+        if self.ausgeliehen:
+            print(f"Das Buch '{self.titel}' von {self.autor} ist ausgeliehen.")
+        else:
+            print(f"Das Buch '{self.titel}' von {self.autor} ist verfügbar.")
+
+
+# Beispiel zur Nutzung der Klasse
+
+buch1 = Buch("Python lernen", "Max Muster")
+buch1.status()
+buch1.ausleihen()
+buch1.status()
+buch1.zurueckgeben()
+buch1.status()
+
+
+Transferaufgabe 14.3.A.01
+
+import datetime
+
+
+class Bankkonto:
+    def __init__(self, inhaber, konto_nr):
+        self.inhaber = inhaber
+        self.konto_nr = konto_nr
+        self.kontostand = 0
+        self.transaktionen = []
+
+
+    def einzahlen(self, betrag):
+        self.kontostand += betrag
+        self.transaktionen.append((datetime.datetime.now(), "Einzahlung", betrag))
+        self.transaktionen = self.transaktionen[-10:]  # Behalte nur die letzten 10 Transaktionen
+
+
+    def abheben(self, betrag):
+        if self.kontostand >= betrag:
+            self.kontostand -= betrag
+            self.transaktionen.append((datetime.datetime.now(), "Abhebung", betrag))
+            self.transaktionen = self.transaktionen[-10:]
+        else:
+            raise ValueError("Nicht genügend Guthaben")
+
+
+    def letzte_transaktionen(self):
+        for datum, typ, betrag in self.transaktionen:
+            print(f"{datum}: {typ} von {betrag}€")
+
+
+def main():
+    konto = Bankkonto("Max Mustermann", "DE1234567890")
+    while True:
+        aktion = input("Wählen Sie eine Aktion: (E)inzahlen, (A)bheben, (T)ransaktionen anzeigen, (B)eenden: ").upper()
+        if aktion == "E":
+            betrag = float(input("Betrag zum Einzahlen: "))
+            konto.einzahlen(betrag)
+            print(f"{betrag}€ wurden eingezahlt.")
+        elif aktion == "A":
+            betrag = float(input("Betrag zum Abheben: "))
+            try:
+                konto.abheben(betrag)
+                print(f"{betrag}€ wurden abgehoben.")
+            except ValueError as e:
+                print(e)
+        elif aktion == "T":
+            konto.letzte_transaktionen()
+        elif aktion == "B":
+            break
+        else:
+            print("Ungültige Aktion.")
+
+
+if __name__ == "__main__":
+    main()
+
+
+Case Study 14.5.C.01
+
+import tkinter as tk
+from tkinter import ttk
+from tkinter import messagebox
+
+
+class Mitarbeiter:
+    def __init__(self, name, position, abteilung, gehalt, einstellungsdatum):
+        self.name = name
+        self.position = position
+        self.abteilung = abteilung
+        self.gehalt = gehalt
+        self.einstellungsdatum = einstellungsdatum
+
+    
+
+    def zeige_daten(self):
+        return f"Name: {self.name}, Position: {self.position}, Abteilung: {self.abteilung}, Gehalt: {self.gehalt}, Einstellungsdatum: {self.einstellungsdatum}"
+
+
+class MitarbeiterVerwaltung:
+    def __init__(self):
+        self.mitarbeiter_liste = []
+
+    
+
+    def hinzufuegen(self, mitarbeiter):
+        self.mitarbeiter_liste.append(mitarbeiter)
+
+    
+
+    def aktualisieren(self, name, neue_daten):
+        for mitarbeiter in self.mitarbeiter_liste:
+            if mitarbeiter.name == name:
+                mitarbeiter.position, mitarbeiter.abteilung, mitarbeiter.gehalt, mitarbeiter.einstellungsdatum = neue_daten
+                return True
+        return False
+
+    
+
+    def loeschen(self, name):
+        for mitarbeiter in self.mitarbeiter_liste:
+            if mitarbeiter.name == name:
+                self.mitarbeiter_liste.remove(mitarbeiter)
+                return True
+        return False
+
+    
+
+    def suchen(self, suchbegriff):
+        ergebnisse = []
+        for mitarbeiter in self.mitarbeiter_liste:
+            if suchbegriff.lower() in mitarbeiter.name.lower() or suchbegriff.lower() in mitarbeiter.abteilung.lower():
+                ergebnisse.append(mitarbeiter.zeige_daten())
+        return ergebnisse
+
+
+class App:
+
+    def __init__(self, root):
+        self.verwaltung = MitarbeiterVerwaltung()
+        self.root = root
+        self.root.title("Mitarbeiterverwaltung")
+
+        
+
+        # Widgets für die Eingabe von Mitarbeiterdaten
+        self.eingabe_frame = ttk.Frame(self.root)
+        self.eingabe_frame.grid(row=0, column=0, padx=10, pady=10)
+
+        
+
+        self.name_label = ttk.Label(self.eingabe_frame, text="Name:")
+        self.name_label.grid(row=0, column=0, sticky=tk.W)
+        self.name_entry = ttk.Entry(self.eingabe_frame)
+        self.name_entry.grid(row=0, column=1)
+
+        
+
+        self.position_label = ttk.Label(self.eingabe_frame, text="Position:")
+        self.position_label.grid(row=1, column=0, sticky=tk.W)
+        self.position_entry = ttk.Entry(self.eingabe_frame)
+        self.position_entry.grid(row=1, column=1)
+
+        
+
+        self.abteilung_label = ttk.Label(self.eingabe_frame, text="Abteilung:")
+        self.abteilung_label.grid(row=2, column=0, sticky=tk.W)
+        self.abteilung_entry = ttk.Entry(self.eingabe_frame)
+        self.abteilung_entry.grid(row=2, column=1)
+
+        
+
+        self.gehalt_label = ttk.Label(self.eingabe_frame, text="Gehalt:")
+        self.gehalt_label.grid(row=3, column=0, sticky=tk.W)
+        self.gehalt_entry = ttk.Entry(self.eingabe_frame)
+        self.gehalt_entry.grid(row=3, column=1)
+
+        
+
+        self.einstellungsdatum_label = ttk.Label(self.eingabe_frame, text="Einstellungsdatum:")
+        self.einstellungsdatum_label.grid(row=4, column=0, sticky=tk.W)
+        self.einstellungsdatum_entry = ttk.Entry(self.eingabe_frame)
+        self.einstellungsdatum_entry.grid(row=4, column=1)
+
+        
+
+        self.hinzufuegen_button = ttk.Button(self.eingabe_frame, text="Hinzufügen", command=self.hinzufuegen)
+        self.hinzufuegen_button.grid(row=5, column=0, columnspan=2, pady=5)
+
+        
+
+        self.aktualisieren_button = ttk.Button(self.eingabe_frame, text="Aktualisieren", command=self.aktualisieren)
+        self.aktualisieren_button.grid(row=6, column=0, columnspan=2, pady=5)
+
+        
+
+        self.loeschen_button = ttk.Button(self.eingabe_frame, text="Löschen", command=self.loeschen)
+        self.loeschen_button.grid(row=7, column=0, columnspan=2, pady=5)
+
+        
+
+        self.suchen_label = ttk.Label(self.eingabe_frame, text="Suchen:")
+        self.suchen_label.grid(row=8, column=0, sticky=tk.W)
+        self.suchen_entry = ttk.Entry(self.eingabe_frame)
+        self.suchen_entry.grid(row=8, column=1)
+        self.suchen_button = ttk.Button(self.eingabe_frame, text="Suchen", command=self.suchen)
+        self.suchen_button.grid(row=9, column=0, columnspan=2, pady=5)
+
+        
+
+        # Widgets für die Anzeige von Suchergebnissen
+        self.ergebnis_frame = ttk.Frame(self.root)
+        self.ergebnis_frame.grid(row=1, column=0, padx=10, pady=10)
+
+        
+
+        self.ergebnis_label = ttk.Label(self.ergebnis_frame, text="Ergebnisse:")
+        self.ergebnis_label.grid(row=0, column=0, sticky=tk.W)
+        self.ergebnis_text = tk.Text(self.ergebnis_frame, height=10, width=50)
+        self.ergebnis_text.grid(row=1, column=0)
+
+    
+
+    def hinzufuegen(self):
+        name = self.name_entry.get()
+        position = self.position_entry.get()
+        abteilung = self.abteilung_entry.get()
+        gehalt = self.gehalt_entry.get()
+        einstellungsdatum = self.einstellungsdatum_entry.get()
+
+        
+
+        if name and position and abteilung and gehalt and einstellungsdatum:
+            mitarbeiter = Mitarbeiter(name, position, abteilung, gehalt, einstellungsdatum)
+            self.verwaltung.hinzufuegen(mitarbeiter)
+            self.ergebnis_text.delete(1.0, tk.END)
+            self.ergebnis_text.insert(tk.END, f"Mitarbeiter hinzugefügt:\n{mitarbeiter.zeige_daten()}")
+            self.clear_entries()
+        else:
+            messagebox.showerror("Fehler", "Bitte füllen Sie alle Felder aus.")
+
+    
+
+    def aktualisieren(self):
+        name = self.name_entry.get()
+        position = self.position_entry.get()
+        abteilung = self.abteilung_entry.get()
+        gehalt = self.gehalt_entry.get()
+        einstellungsdatum = self.einstellungsdatum_entry.get()
+
+        
+
+        if name and position and abteilung and gehalt and einstellungsdatum:
+            if self.verwaltung.aktualisieren(name, (position, abteilung, gehalt, einstellungsdatum)):
+                self.ergebnis_text.delete(1.0, tk.END)
+                self.ergebnis_text.insert(tk.END, f"Mitarbeiter aktualisiert:\n{name}")
+                self.clear_entries()
+            else:
+                messagebox.showerror("Fehler", f"Kein Mitarbeiter mit dem Namen {name} gefunden.")
+        else:
+            messagebox.showerror("Fehler", "Bitte füllen Sie alle Felder aus.")
+
+    
+
+    def loeschen(self):
+        name = self.name_entry.get()
+
+        
+
+        if name:
+            if self.verwaltung.loeschen(name):
+                self.ergebnis_text.delete(1.0, tk.END)
+                self.ergebnis_text.insert(tk.END, f"Mitarbeiter gelöscht:\n{name}")
+                self.clear_entries()
+            else:
+                messagebox.showerror("Fehler", f"Kein Mitarbeiter mit dem Namen {name} gefunden.")
+        else:
+            messagebox.showerror("Fehler", "Bitte geben Sie einen Namen ein.")
+
+    
+
+    def suchen(self):
+        suchbegriff = self.suchen_entry.get()
+
+        
+
+        if suchbegriff:
+            ergebnisse = self.verwaltung.suchen(suchbegriff)
+            self.ergebnis_text.delete(1.0, tk.END)
+            if ergebnisse:
+                for ergebnis in ergebnisse:
+                    self.ergebnis_text.insert(tk.END, f"{ergebnis}\n\n")
+            else:
+                self.ergebnis_text.insert(tk.END, "Keine Ergebnisse gefunden.")
+        else:
+            messagebox.showerror("Fehler", "Bitte geben Sie einen Suchbegriff ein.")
+
+    
+
+    def clear_entries(self):
+        self.name_entry.delete(0, tk.END)
+        self.position_entry.delete(0, tk.END)
+        self.abteilung_entry.delete(0, tk.END)
+        self.gehalt_entry.delete(0, tk.END)
+        self.einstellungsdatum_entry.delete(0, tk.END)
+        self.suchen_entry.delete(0, tk.END)
+
+
+# Hauptprogramm
+
+if __name__ == "__main__":
+    root = tk.Tk()
+    app = App(root)
+    root.mainloop()
+
+Übung 14.5.Ü.01
+
+class Auto:
+    def __init__(self, marke, modell, kilometerstand, tankfüllung):
+        self.marke = marke
+        self.modell = modell
+        self.kilometerstand = kilometerstand
+        self.tankfüllung = tankfüllung
+
+    def fahren(self, kilometer):
+        # Verbrauch: 5% pro 100 km => 0.05% pro km
+        verbrauch_pro_km = 5 / 100
+        verbrauch = (kilometer * verbrauch_pro_km)
+        
+        if self.tankfuellung - verbrauch < 0:
+            print("Nicht genug Tankfüllung für diese Strecke!")
+            return
+
+        self.kilometerstand += kilometer
+        self.tankfuellung -= verbrauch
+        print(f"{kilometer} km gefahren. Neuer Kilometerstand: {self.kilometerstand}, Tankfüllung: {self.tankfuellung:.2f}%")
+
+    def tanken(self, prozent):
+        if prozent < 0:
+            print("Ungültiger Tankwert.")
+            return
+        self.tankfuellung += prozent
+        if self.tankfuellung > 100:
+            self.tankfuellung = 100
+        print(f"Getankt. Aktuelle Tankfüllung: {self.tankfuellung:.2f}%")
+
+Beispielnutzung:
+
+mein_auto = Auto("VW", "Golf", 50000, 50)
+mein_auto.fahren(200)   # Sollte 10% verbrauchen (200 km * 0.05%)
+mein_auto.tanken(30)    # Sollte die Tankfüllung auf maximal 100% bringen
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
